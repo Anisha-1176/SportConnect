@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "979949766110",
+    "project_id": "sportconnect-ff74b",
+    "storage_bucket": "sportconnect-ff74b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:979949766110:android:8158fe9c364d27a10e094f",
+        "android_client_info": {
+          "package_name": "com.example.sportconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbGcNgxIcyClca5mXcHl040bwVrJVytug"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:979949766110:android:3d085951851d40ef0e094f",
+        "android_client_info": {
+          "package_name": "com.example.sportconnect1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbGcNgxIcyClca5mXcHl040bwVrJVytug"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
