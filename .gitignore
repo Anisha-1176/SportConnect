@@ -2,8 +2,11 @@
 *.class
 *.log
 *.pyc
+*.pyo
 *.swp
 .DS_Store
+Thumbs.db
+
 .atom/
 .build/
 .buildlog/
@@ -12,56 +15,41 @@
 .swiftpm/
 migrate_working_dir/
 
-# IntelliJ related
+# IntelliJ / Android Studio
 *.iml
 *.ipr
 *.iws
 .idea/
 
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
+# VS Code
+.vscode/
 
-# Flutter/Dart/Pub related
-**/doc/api/
-**/ios/Flutter/.last_build_id
+# Flutter / Dart / Pub
 .dart_tool/
-.flutter-plugins-dependencies
-.pub-cache/
+.packages
 .pub/
-/build/
-/coverage/
+.pub-cache/
+build/
+coverage/
+doc/api/
 
-# Symbolication related
-app.*.symbols
+.flutter-plugins
+.flutter-plugins-dependencies
 
-# Obfuscation related
-app.*.map.json
+# iOS build cache
+**/ios/Flutter/.last_build_id
 
-# Android Studio will place build artifacts here
+# Firebase cache
+.firebase/
+
+# Environment variables
+.env
+.env*
+
+# Python cache
+__pycache__/
+
+# Android build outputs
 /android/app/debug
 /android/app/profile
 /android/app/release
-
-# Firebase local cache
-.firebase/
-
-# Flutter plugin files
-.flutter-plugins
-
-# Local environment variables
-.env
-
-# Python cache (because you have python files)
-__pycache__/
-*.pyo
-
-# VS Code settings (optional)
-.vscode/
-
-# macOS files
-*.DS_Store
-
-# Windows
-Thumbs.db
